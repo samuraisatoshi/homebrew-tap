@@ -7,7 +7,6 @@ class TlcRsAddons < Formula
   license "MIT"
 
   depends_on "samuraisatoshi/tap/tlc-rs"
-  depends_on "python@3"
 
   def install
     pkgshare.install "plugins", "skill", "mcp-proxy"
