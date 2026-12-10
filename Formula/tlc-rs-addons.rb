@@ -1,9 +1,9 @@
 class TlcRsAddons < Formula
   desc "Optional multi-host AI agent plugins and Mermaid statechart tools for tlc-rs"
   homepage "https://github.com/samuraisatoshi/tlc-rs"
-  url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.2.0/tlc-rs-addons-v0.2.0.tar.gz"
-  version "0.2.0"
-  sha256 "76172f8db819017589504763d0bd0be209b3c81e913787726fbd0c2c35d7b0ca"
+  url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.2.1/tlc-rs-addons-v0.2.1.tar.gz"
+  version "0.2.1"
+  sha256 "8a536aa7fd61b0d9866991f8fe4a9dd29e9ddb51b638b808d6446dc78be994ee"
   license "MIT"
 
   depends_on "samuraisatoshi/tap/tlc-rs"
