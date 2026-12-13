@@ -7,20 +7,20 @@ class TlcRs < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.3.0/tlc-rs-v0.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "9046d7885aac413e3d2e6fe902993e37079de1c3387ce54ca2d8b190d674cd3c"
+      sha256 "d69e937eab691355641f3ee7645ffb465c356d127ebaef26ec38f42235c2ba26"
     else
       url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.3.0/tlc-rs-v0.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6d477d5ececb99917b7b391c902f6385cbb06002478251e3a79b720dc34ea706"
+      sha256 "c895f74e2b6748c7429eab7602dcae7d1e4f5434488d57e5c1fe47d4ff7d43e6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.3.0/tlc-rs-v0.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "60a64cf31c1bbcddae68cc995e0f688a4102040e85a8837e67e962f4e285737f"
+      sha256 "7cd4ac94266898e4088308269c9f8c8914db9e546826efd4b39ed861e25420e1"
     else
       url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.3.0/tlc-rs-v0.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "8b8bdd27d6d8b9496812848b77983c1b318661ba2ee37be6d8d7d439d0e0ead8"
+      sha256 "d793b476bc9e5c1a854ee5056c5d41182cd42172db798d08b1bc2f7dfd9734e5"
     end
   end
 
