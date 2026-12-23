@@ -19,6 +19,7 @@ brew trust samuraisatoshi/tap
 | :--- | :--- | :--- |
 | `tlc-rs` | Zero-dependency Rust port of TLC, SANY, and PlusCal (`100%` `tla2tools.jar` parity). | `brew install tlc-rs` |
 | `tlc-rs-addons` | Multi-harness plugin manager (`tlc-rs-plugin`) and Mermaid trace renderer (`tlc-rs-mermaid`). | `brew install tlc-rs-addons` |
+| `v4agent` | Streaming biological compression (`v4stream`) and two-stage MCP/ACP genome gateway (`v4agent`) with TUI setup wizard. | `brew install v4agent` |
 
 ---
 
