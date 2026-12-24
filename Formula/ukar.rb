@@ -3,26 +3,26 @@
 class Ukar < Formula
   desc "Governed AI engineering control plane (ukar-core, ukar-migrate, ukar-install)"
   homepage "https://github.com/samuraisatoshi/ukar"
-  version "1.11.1"
+  version "1.11.3"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.1/ukar-v1.11.1-mac-apple-silicon.tar.gz"
-      sha256 "d00ca34abdda0d63344c4c730af3c67b4a485b1030354de7b5bed761e6175001"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-mac-apple-silicon.tar.gz"
+      sha256 "cf382446ed7eff83b745764ec88c93be2972189c2cfbed62a3e564d9ec8196e3"
     else
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.1/ukar-v1.11.1-mac-intel.tar.gz"
-      sha256 "a4ed2c37461636688eca7bedfe7e212346ec673c5d092d84ee7d48b6ff43546a"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-mac-intel.tar.gz"
+      sha256 "39ac21c9cefcf29a231a9bdc02b8507e34836d9faf65c73e685a90f7e7e0e1f3"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.1/ukar-v1.11.1-linux-arm64.tar.gz"
-      sha256 "6a3e725aa87ed9ec8dd14c2bb821b5fb177b2960d6d9d4575401e6c726437f8d"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-linux-arm64.tar.gz"
+      sha256 "0132c918053f96af86181af0fc46937264a5f0c417a8f387e912b0ae66dc4fa4"
     else
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.1/ukar-v1.11.1-linux-x86_64.tar.gz"
-      sha256 "187849e3a22f8f9c59fed961c5f8cf80cab9c2dc7d15fc9b732bad9958d567eb"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-linux-x86_64.tar.gz"
+      sha256 "9c2fbc9194c371d8ea175ed5c4aa6d759cd8cee73f87e49f69417b2616f52f15"
     end
   end
 
