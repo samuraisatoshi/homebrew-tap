@@ -1,26 +1,26 @@
 class Parabok < Formula
   desc "Records hypotheses, trials and the frontier of an agent's work outside Git"
   homepage "https://github.com/samuraisatoshi/parabok"
-  version "1.0.0"
+  version "1.0.1"
   license "BSD-3-Clause"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.0/parabok-v1.0.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8541d053af5db874b09bb1fc976918445db1d10ed67b518f6927b5455f6ab406"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.1/parabok-v1.0.1-aarch64-apple-darwin.tar.gz"
+      sha256 "c8fca15aaae4dadd99fc4de44df0a674e4eb70db91e953d67c92720dcacb6ec5"
     else
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.0/parabok-v1.0.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b367495712a893b6d2f8728a57695f68e2e63897303441f22af9b0bfaeff8e0f"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.1/parabok-v1.0.1-x86_64-apple-darwin.tar.gz"
+      sha256 "f8fa3386d88d57ecb0def1e214cea86a268a58d66a0e1062c737de402f5cb674"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.0/parabok-v1.0.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "27032d5fd5ff667f4d9d6424a77fb8957c6dad0680c9c0b5ef64d30d8b8703a7"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.1/parabok-v1.0.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "081eedc0069f2f07bc926aed1e62cc58f3c55a95d586e15b3664adb2a29772f9"
     else
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.0/parabok-v1.0.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e0d804466426923fae49aa7ce3dc398efe3b233f970e3783f9cc4f3e0e95d9bd"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.0.1/parabok-v1.0.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "7436dd3a813599072e340fcd5664c116e1a923d6da5fa6bc32c110e116b95d37"
     end
   end
 
