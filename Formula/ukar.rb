@@ -9,20 +9,20 @@ class Ukar < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-mac-apple-silicon.tar.gz"
-      sha256 "cf382446ed7eff83b745764ec88c93be2972189c2cfbed62a3e564d9ec8196e3"
+      sha256 "77c9d7551f461605e6c038be2bf11704af30cb4ec499806f5b5aced6c324a8ff"
     else
       url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-mac-intel.tar.gz"
-      sha256 "39ac21c9cefcf29a231a9bdc02b8507e34836d9faf65c73e685a90f7e7e0e1f3"
+      sha256 "08610790354a1a46434bf928543fe1d346508dede89fc6e25e1dc5d8cfebbb45"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
       url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-linux-arm64.tar.gz"
-      sha256 "0132c918053f96af86181af0fc46937264a5f0c417a8f387e912b0ae66dc4fa4"
+      sha256 "3c996abb17b1a2d405fd1f6ad8ee9f7fd73d1aa5070a840508726a19c99d0a74"
     else
       url "https://github.com/samuraisatoshi/ukar/releases/download/v1.11.3/ukar-v1.11.3-linux-x86_64.tar.gz"
-      sha256 "9c2fbc9194c371d8ea175ed5c4aa6d759cd8cee73f87e49f69417b2616f52f15"
+      sha256 "fb60b8920dc8a1b7f06422d273bb0e4a7c4b3417de461dc43b7fc900c130cb8e"
     end
   end
 
