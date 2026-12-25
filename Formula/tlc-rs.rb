@@ -1,26 +1,26 @@
 class TlcRs < Formula
   desc "Native Rust port of the TLA+ TLC model checker and PlusCal translator (zero JVM)"
   homepage "https://github.com/samuraisatoshi/tlc-rs"
-  version "0.6.0"
+  version "0.7.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.6.0/tlc-rs-v0.6.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3c94de6e52fc29ba2cf54bbf4ecf17ae19060ecc5a0f90bbdf07d38449bd922f"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-v0.7.0-aarch64-apple-darwin.tar.gz"
+      sha256 "6c09226b32687a979200c8f19f270d7cb4f2254645e86a0d5491fb80dd2e49f4"
     else
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.6.0/tlc-rs-v0.6.0-x86_64-apple-darwin.tar.gz"
-      sha256 "8dab32a13e52dfaabf958937469e295b86c19b1ab64852fdb435b07dc9e85765"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-v0.7.0-x86_64-apple-darwin.tar.gz"
+      sha256 "cb212fd58fa439d7fb96b58ad20bf9943eac64b01325ee1d1f43797d3eb247d6"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.6.0/tlc-rs-v0.6.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1393a47def0980c52d7bbe4af768b4a2973783e8c5765bba00ef8b59945006bf"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f390e03e953b0753b85b6ee8f75594dfde81e80198605e747a2a4453d570a158"
     else
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.6.0/tlc-rs-v0.6.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d34b24a77bb93ac17dcb571509624047378ae1d0cbede65c263052812f8df936"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d9e4d9b5c480f0dec1a81ab89193f1e38ce0adf326c4beff23088066e288cc9b"
     end
   end
 
