@@ -1,26 +1,26 @@
 class TlcRsJit < Formula
   desc "Optional tlc-rs binary with Cranelift CPU JIT and opt-in Apple Silicon Metal"
   homepage "https://github.com/samuraisatoshi/tlc-rs"
-  version "0.7.0"
+  version "0.8.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-jit-v0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "8bbb9d474c9e7b5abf23ecd7f2ca1ef0e057f39b9d2d966980e706e81e59f89b"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.8.0/tlc-rs-jit-v0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "20eb424872dc2804d19ff302f9774c8e8ca3f53e76933744e129cf0704fe9998"
     else
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-jit-v0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "12ef80ba81a28b570d76d2a768e2ed1857e6b3586387367518bd345c40539f6b"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.8.0/tlc-rs-jit-v0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "63e0b69be02e82aa40b3a3c7d4ea9c86e141f4629a0adf68189769aff94b4539"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-jit-v0.7.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b2c157510dbe9c9c4073e6e3aa579c7c36011673daa3c452eb5c2345c37e0988"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.8.0/tlc-rs-jit-v0.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "267c84d04bf968f69c941d4759772d41d0cc5a1fc37e7b643961c52ab6466cf5"
     else
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.7.0/tlc-rs-jit-v0.7.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "85a21947398ec1f121f2d83b4b63ee79315ad7056c07088249d6f7338098faa6"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.8.0/tlc-rs-jit-v0.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "33bcdb303dc180537ab3a0fe8c58a4a173323db06064d0547f27be01e91ecb74"
     end
   end
 
