@@ -9,7 +9,7 @@ class Tipiti < Formula
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/samuraisatoshi/tipiti/releases/download/v1.8.0/tipiti-v1.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "07b9a4f86e1f3666d0a0bd6a41553f5d78368d7e1a150e12ef48cced8398baa9"
+      sha256 "a191a37ab5144145353bf2045edcec658be3d1b5b51244d6772c81459b7c7aea"
     else
       url "https://github.com/samuraisatoshi/tipiti/archive/refs/tags/v1.8.0.tar.gz"
       sha256 "253990768562e279b2f64e32edc8f0d1b06ce0afa47049175617f99288c81ec9"
@@ -18,13 +18,12 @@ class Tipiti < Formula
   end
 
   on_linux do
-    if Hardware::CPU.intel?
-      url "https://github.com/samuraisatoshi/tipiti/releases/download/v1.8.0/tipiti-v1.8.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "99e43e584a352ae260281871679c0cb41a169690659029fe9044fc842dbfd96c"
+    if Hardware::CPU.arm?
+      url "https://github.com/samuraisatoshi/tipiti/releases/download/v1.8.0/tipiti-v1.8.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3e5f49c0f21a08c134fab525834c22cad51f3346855f40b242741cf34685934b"
     else
-      url "https://github.com/samuraisatoshi/tipiti/archive/refs/tags/v1.8.0.tar.gz"
-      sha256 "253990768562e279b2f64e32edc8f0d1b06ce0afa47049175617f99288c81ec9"
-      depends_on "rust" => :build
+      url "https://github.com/samuraisatoshi/tipiti/releases/download/v1.8.0/tipiti-v1.8.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "3b01c277d26e28d4a6bf04d47df9c97c07d8d7564401fe1969acc01836dd05ac"
     end
   end
 
