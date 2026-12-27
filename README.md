@@ -22,6 +22,7 @@ brew trust samuraisatoshi/tap
 | `v4agent` | Streaming biological compression (`v4stream`) and two-stage MCP/ACP genome gateway (`v4agent`) with TUI setup wizard. | `brew install v4agent` |
 | `ukar` | Governed AI engineering control plane (`ukar-core`, `ukar-migrate`, `ukar-install`). | `brew install ukar` |
 | `parabok` | Records hypotheses, trials, and the Pareto frontier of an agent's work outside Git (`parabok`). | `brew install parabok` |
+| `tipiti` | Domain-aware archival container over `zstd` with read-only NFSv3 mount and PQC (`tipiti`; prebuilt macOS ARM64, Linux `x86_64` & ARM64/RPi >= 4). | `brew install tipiti` |
 
 ---
 
