@@ -1,32 +1,34 @@
 class Parabok < Formula
   desc "Records hypotheses, trials and the frontier of an agent's work outside Git"
   homepage "https://github.com/samuraisatoshi/parabok"
-  version "1.2.0"
+  version "1.2.1"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.0/parabok-v1.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "0c07d59eb1cb8f18f6cec69be355b7b1aeea0840a82c1c1562e6c2b533b939e8"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.1/parabok-v1.2.1-aarch64-apple-darwin.tar.gz"
+      sha256 "c61bc7d21b0a56180e815b5c0267be50e5b7d8c1611581812575bdbabb692a63"
     else
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.0/parabok-v1.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "b34069495832544c6ddf48e7f96d1a9da19295f0394177e2edb43f651a0622b1"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.1/parabok-v1.2.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8157eb47ec25824b46a1e66dc42a9668365151faaa94da770de65378c7383d99"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.0/parabok-v1.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0496f5d12fbfb83320219efcc3b6591a93b19a3e88c624be9921d1ef2f85df62"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.1/parabok-v1.2.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "9ef82081ad20b3266efe8ed09cd696c5f87a7f9807b0262d6443e9f13e409c51"
     else
-      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.0/parabok-v1.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b9814fa71712b1d40eb05d61c77c8df0559a198792304a15f923e0f668818546"
+      url "https://github.com/samuraisatoshi/parabok/releases/download/v1.2.1/parabok-v1.2.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a44a28a5d3120c711d63b80cb3fb74b795fdb3ebbbddbb919a107f547ed9c27d"
     end
   end
 
   def install
     bin.install "parabok"
     prefix.install "LICENSE"
+    prefix.install "NOTICE" if File.exist?("NOTICE")
+    prefix.install "THIRD-PARTY-NOTICES" if File.exist?("THIRD-PARTY-NOTICES")
   end
 
   test do
