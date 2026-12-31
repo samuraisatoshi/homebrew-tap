@@ -1,26 +1,26 @@
 class TlcRs < Formula
   desc "Unified Rust TLA+ TLC model checker with Cranelift JIT, Metal, exact Reals, and ontology/Lean 4"
   homepage "https://github.com/samuraisatoshi/tlc-rs"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.0/tlc-rs-v0.10.0-aarch64-apple-darwin.tar.gz"
-      sha256 "ac735fc93f6b623da1518066885bbf86e4b87ccc9ea88a570e414fce27b29bdd"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.1/tlc-rs-v0.10.1-aarch64-apple-darwin.tar.gz"
+      sha256 "5d2616e314aa1cebf90c9fb0ed875f4aba0ac5e7805c042d3653ef2ac9fe2029"
     else
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.0/tlc-rs-v0.10.0-x86_64-apple-darwin.tar.gz"
-      sha256 "d6e1641f68a4ad13bc29ee0097a66015435b34539037a25f24d748dbf027af4f"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.1/tlc-rs-v0.10.1-x86_64-apple-darwin.tar.gz"
+      sha256 "38e40ef8ffc5cd77c8959b9a63a71d2710bc08ab1cc459f50b45edc9760df3b9"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.0/tlc-rs-v0.10.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "5ca9f7a639575ac05a2e31fb4f0538152dce16311ae1938b46e00705b1ae043c"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.1/tlc-rs-v0.10.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7bc0bdd162d9d33fa7928345c9d414a3a682f4f8f921dc6f6746de6e39349f63"
     else
-      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.0/tlc-rs-v0.10.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "399a60591290b6b60081eea8fbc9898f24866d7cb3b65932dc165a7347d86d6f"
+      url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.1/tlc-rs-v0.10.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "16aade3d21ae2fedab9f02c11b838ce483a44047e9cbdd906d7df783f47160d9"
     end
   end
 
