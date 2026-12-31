@@ -1,9 +1,9 @@
 class TlcRsJit < Formula
   desc "Transitional alias for unified tlc-rs (Cranelift JIT and Metal are built in)"
   homepage "https://github.com/samuraisatoshi/tlc-rs"
-  url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.9.1/tlc-rs-addons-v0.9.1.tar.gz"
-  version "0.9.1"
-  sha256 "f8372074109394f7e8547ec345fa515d465efbef358a3652715e55983b3edd01"
+  url "https://github.com/samuraisatoshi/tlc-rs/releases/download/v0.10.0/tlc-rs-addons-v0.10.0.tar.gz"
+  version "0.10.0"
+  sha256 "fe6faee49a5c3cc9a49bcbc8994338374aa1709c6a6b8b321a9342154e829ba9"
   license "MIT"
 
   deprecate! date: "2026-12-28", because: "is now unified into the tlc-rs formula"
