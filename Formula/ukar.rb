@@ -3,46 +3,62 @@
 class Ukar < Formula
   desc "Governed AI engineering control plane (ukar-core, ukar-migrate, ukar-install)"
   homepage "https://github.com/samuraisatoshi/ukar"
-  version "1.23.1"
+  version "1.24.0"
   license "AGPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.23.1/ukar-v1.23.1-mac-apple-silicon.tar.gz"
-      sha256 "f433b517a4b22926ce1b0d9fd294cb36af1887ecf667ad1a273ea11c64cfdc0b"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.24.0/ukar-v1.24.0-mac-apple-silicon.tar.gz"
+      sha256 "9ca6f8de56e6572c5989bcec07ec0ed3c51ac9478a8340b44e9460616866ab89"
     else
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.23.1/ukar-v1.23.1-mac-intel.tar.gz"
-      sha256 "f265a68dad01f7f2d745e02917c11a065ff40a46426cf09677ec070c2587213a"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.24.0/ukar-v1.24.0-mac-intel.tar.gz"
+      sha256 "2f55b252d6290d18bcaf6185c63a55a3d996113df8c320b837e76b04f3a31668"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.23.1/ukar-v1.23.1-linux-arm64.tar.gz"
-      sha256 "4108e9b474fa80bc4b9127083d66be5d11b7639a757870ae0990ba92dd22080f"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.24.0/ukar-v1.24.0-linux-arm64.tar.gz"
+      sha256 "4f73686f7e023d2824e6cf002a3154cb1e474a8b2477c154520d79a38c75ab81"
     else
-      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.23.1/ukar-v1.23.1-linux-x86_64.tar.gz"
-      sha256 "2e92c21b1166e13388f3f4574fe2aa8caaf4346cc0db45b17aa3b91e20e24200"
+      url "https://github.com/samuraisatoshi/ukar/releases/download/v1.24.0/ukar-v1.24.0-linux-x86_64.tar.gz"
+      sha256 "67cff2e71c5e0e77fef493ad593c7a1c84188aad9c45641a0c4af290bb10ffa9"
     end
   end
 
   def install
-    bin.install "bin/ukar-core", "bin/ukar-migrate", "bin/ukar-install", "bin/ukar-cli"
+    %w[
+      bin mcp config scripts docs harness .opencode .ukar
+      INSTALL.md INSTALL_LLM.md SETUP-GUIDE.md README.md
+    ].each do |entry|
+      libexec.install entry if File.exist?(entry)
+    end
+    bin.install_symlink libexec/"bin/ukar-core",
+                        libexec/"bin/ukar-migrate",
+                        libexec/"bin/ukar-install",
+                        libexec/"bin/ukar-cli"
     prefix.install "LICENSE", "NOTICE" if File.exist?("LICENSE") && File.exist?("NOTICE")
     prefix.install "COMMERCIAL-LICENSE.md" if File.exist?("COMMERCIAL-LICENSE.md")
-    pkgshare.install "harness" if Dir.exist?("harness")
+    pkgshare.install_symlink libexec/"harness" if Dir.exist?(libexec/"harness")
   end
 
   def caveats
     <<~EOS
-      Run the installer to configure PostgreSQL, Ollama, and MCP clients:
+      Complete setup (copies the self-contained bundle to ~/.ukar/install and configures DB, AI, MCP, hooks, and service):
         ukar-install
 
-      Check the installed core version:
+      Unattended setup:
+        ukar-install --yes --cli all
+
+      Register all 6 AI harnesses over Streamable HTTP (no git clone needed):
+        node ~/.ukar/install/scripts/register-all.js --harness all --transport http
+
+      Inspect AI providers and check core version:
+        ukar-cli ai providers
         ukar-core --version
 
-      Compiled harness reference trees are installed under:
-        #{pkgshare}/harness
+      Autonomous LLM install guide:
+        #{libexec}/INSTALL_LLM.md
     EOS
   end
 
